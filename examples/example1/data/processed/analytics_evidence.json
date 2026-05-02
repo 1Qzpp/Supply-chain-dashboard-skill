@@ -1,0 +1,588 @@
+{
+  "descriptive_operations_analytics": {
+    "revenue_by_product": [
+      {
+        "name": "Skincare",
+        "value": 241628.1621
+      },
+      {
+        "name": "Haircare",
+        "value": 174455.3906
+      },
+      {
+        "name": "Cosmetics",
+        "value": 161521.266
+      }
+    ],
+    "revenue_by_location": [
+      {
+        "name": "Mumbai",
+        "value": 137755.0269
+      },
+      {
+        "name": "Kolkata",
+        "value": 137077.551
+      },
+      {
+        "name": "Chennai",
+        "value": 119142.8157
+      },
+      {
+        "name": "Bangalore",
+        "value": 102601.7239
+      },
+      {
+        "name": "Delhi",
+        "value": 81027.7012
+      }
+    ],
+    "supplier_risk": [
+      {
+        "name": "Supplier 4",
+        "value": 70.3534,
+        "count": 18
+      },
+      {
+        "name": "Supplier 5",
+        "value": 68.3946,
+        "count": 18
+      },
+      {
+        "name": "Supplier 2",
+        "value": 65.5362,
+        "count": 22
+      },
+      {
+        "name": "Supplier 3",
+        "value": 65.263,
+        "count": 15
+      },
+      {
+        "name": "Supplier 1",
+        "value": 60.7444,
+        "count": 27
+      }
+    ],
+    "inspection_distribution": {
+      "Pending": 41,
+      "Fail": 36,
+      "Pass": 23
+    },
+    "inventory_health_distribution": {
+      "Low": 28,
+      "Healthy": 28,
+      "Critical": 26,
+      "Overstock": 18
+    },
+    "operational_segment_distribution": {
+      "Replenishment Focus": 35,
+      "Priority Recovery": 32,
+      "Stable Flow": 21,
+      "Cost Control": 8,
+      "Quality Watch": 4
+    }
+  },
+  "revenue_exposure": {
+    "low_stock_records": 54,
+    "low_stock_revenue_exposure": 337803.8625,
+    "inspection_fail_records": 36,
+    "inspection_fail_revenue_exposure": 190565.5326,
+    "pending_quality_records": 41,
+    "pending_quality_revenue_exposure": 255729.5411,
+    "high_risk_supplier_records": 88,
+    "high_risk_supplier_revenue_exposure": 502920.9343,
+    "anomaly_records": 34,
+    "anomaly_revenue_exposure": 178115.5973
+  },
+  "supplier_management": [
+    {
+      "supplier": "Supplier 4",
+      "records": 18,
+      "revenue": 86468.9618,
+      "avg_risk": 70.3534,
+      "fail_rate_pct": 66.6667,
+      "pending_rate_pct": 33.3333,
+      "avg_lead_time": 37.8889,
+      "low_stock_count": 8,
+      "recommended_action": "supplier remediation"
+    },
+    {
+      "supplier": "Supplier 5",
+      "records": 18,
+      "revenue": 110343.4637,
+      "avg_risk": 68.3946,
+      "fail_rate_pct": 38.8889,
+      "pending_rate_pct": 44.4444,
+      "avg_lead_time": 37.2778,
+      "low_stock_count": 9,
+      "recommended_action": "supplier remediation"
+    },
+    {
+      "supplier": "Supplier 2",
+      "records": 22,
+      "revenue": 125467.4186,
+      "avg_risk": 65.5362,
+      "fail_rate_pct": 36.3636,
+      "pending_rate_pct": 40.9091,
+      "avg_lead_time": 37.3182,
+      "low_stock_count": 13,
+      "recommended_action": "quality closure"
+    },
+    {
+      "supplier": "Supplier 3",
+      "records": 15,
+      "revenue": 97795.9796,
+      "avg_risk": 65.263,
+      "fail_rate_pct": 20.0,
+      "pending_rate_pct": 66.6667,
+      "avg_lead_time": 34.4667,
+      "low_stock_count": 10,
+      "recommended_action": "quality closure"
+    },
+    {
+      "supplier": "Supplier 1",
+      "records": 27,
+      "revenue": 157528.995,
+      "avg_risk": 60.7444,
+      "fail_rate_pct": 22.2222,
+      "pending_rate_pct": 29.6296,
+      "avg_lead_time": 35.4444,
+      "low_stock_count": 14,
+      "recommended_action": "replenishment cadence review"
+    }
+  ],
+  "transport_modes": [
+    {
+      "mode": "Road",
+      "records": 29,
+      "revenue": 159315.2322,
+      "avg_cost_to_revenue_ratio": 0.1543,
+      "avg_margin_pct": 84.5713,
+      "avg_shipping_cost": 5.5421
+    },
+    {
+      "mode": "Air",
+      "records": 26,
+      "revenue": 155735.3497,
+      "avg_cost_to_revenue_ratio": 0.1479,
+      "avg_margin_pct": 85.2123,
+      "avg_shipping_cost": 6.0178
+    },
+    {
+      "mode": "Rail",
+      "records": 28,
+      "revenue": 164990.4177,
+      "avg_cost_to_revenue_ratio": 0.1354,
+      "avg_margin_pct": 86.4627,
+      "avg_shipping_cost": 5.4691
+    },
+    {
+      "mode": "Sea",
+      "records": 17,
+      "revenue": 97563.8192,
+      "avg_cost_to_revenue_ratio": 0.1073,
+      "avg_margin_pct": 89.2723,
+      "avg_shipping_cost": 4.9703
+    }
+  ],
+  "route_carrier_heatmap": [
+    {
+      "route": "Route B",
+      "carrier": "Carrier C",
+      "records": 8,
+      "avg_cost_to_revenue_ratio": 0.1863,
+      "avg_shipping_cost": 5.2085,
+      "avg_margin_pct": 81.3689
+    },
+    {
+      "route": "Route C",
+      "carrier": "Carrier A",
+      "records": 3,
+      "avg_cost_to_revenue_ratio": 0.1785,
+      "avg_shipping_cost": 6.3395,
+      "avg_margin_pct": 82.1484
+    },
+    {
+      "route": "Route C",
+      "carrier": "Carrier C",
+      "records": 7,
+      "avg_cost_to_revenue_ratio": 0.161,
+      "avg_shipping_cost": 5.5647,
+      "avg_margin_pct": 83.8961
+    },
+    {
+      "route": "Route B",
+      "carrier": "Carrier A",
+      "records": 13,
+      "avg_cost_to_revenue_ratio": 0.1605,
+      "avg_shipping_cost": 6.228,
+      "avg_margin_pct": 83.9492
+    },
+    {
+      "route": "Route A",
+      "carrier": "Carrier B",
+      "records": 17,
+      "avg_cost_to_revenue_ratio": 0.1598,
+      "avg_shipping_cost": 5.5302,
+      "avg_margin_pct": 84.0228
+    },
+    {
+      "route": "Route B",
+      "carrier": "Carrier B",
+      "records": 16,
+      "avg_cost_to_revenue_ratio": 0.1374,
+      "avg_shipping_cost": 5.1745,
+      "avg_margin_pct": 86.2568
+    },
+    {
+      "route": "Route C",
+      "carrier": "Carrier B",
+      "records": 10,
+      "avg_cost_to_revenue_ratio": 0.1137,
+      "avg_shipping_cost": 6.0093,
+      "avg_margin_pct": 88.6295
+    },
+    {
+      "route": "Route A",
+      "carrier": "Carrier A",
+      "records": 12,
+      "avg_cost_to_revenue_ratio": 0.1091,
+      "avg_shipping_cost": 4.6296,
+      "avg_margin_pct": 89.0865
+    },
+    {
+      "route": "Route A",
+      "carrier": "Carrier C",
+      "records": 14,
+      "avg_cost_to_revenue_ratio": 0.0951,
+      "avg_shipping_cost": 5.8399,
+      "avg_margin_pct": 90.4881
+    }
+  ],
+  "location_profiles": [
+    {
+      "location": "Mumbai",
+      "records": 22,
+      "revenue": 137755.0269,
+      "low_stock_count": 11,
+      "fail_count": 5,
+      "pending_count": 12,
+      "avg_risk": 66.1774
+    },
+    {
+      "location": "Kolkata",
+      "records": 25,
+      "revenue": 137077.551,
+      "low_stock_count": 11,
+      "fail_count": 8,
+      "pending_count": 12,
+      "avg_risk": 66.2048
+    },
+    {
+      "location": "Chennai",
+      "records": 20,
+      "revenue": 119142.8157,
+      "low_stock_count": 14,
+      "fail_count": 10,
+      "pending_count": 5,
+      "avg_risk": 65.6625
+    },
+    {
+      "location": "Bangalore",
+      "records": 18,
+      "revenue": 102601.7239,
+      "low_stock_count": 7,
+      "fail_count": 5,
+      "pending_count": 8,
+      "avg_risk": 62.6923
+    },
+    {
+      "location": "Delhi",
+      "records": 15,
+      "revenue": 81027.7012,
+      "low_stock_count": 11,
+      "fail_count": 8,
+      "pending_count": 4,
+      "avg_risk": 67.0381
+    }
+  ],
+  "priority_actions": [
+    {
+      "sku": "SKU60",
+      "product_type": "Skincare",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 4",
+      "revenue_generated": 8864.084349586436,
+      "inventory_health": "Low",
+      "inspection_results": "Fail",
+      "supply_risk_score": 82.7849,
+      "action_priority_score": 95,
+      "recommended_action": "replenish, quality review, supplier review, regional protection",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU66",
+      "product_type": "Skincare",
+      "location": "Kolkata",
+      "supplier_name": "Supplier 5",
+      "revenue_generated": 8367.721618020154,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 81.2746,
+      "action_priority_score": 95,
+      "recommended_action": "replenish, quality review, supplier review, regional protection",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU78",
+      "product_type": "Haircare",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 5",
+      "revenue_generated": 1292.4584179377562,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 74.6954,
+      "action_priority_score": 90,
+      "recommended_action": "replenish, quality closure, supplier review, transport cost review, regional protection",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU52",
+      "product_type": "Skincare",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 1",
+      "revenue_generated": 9435.76260891213,
+      "inventory_health": "Low",
+      "inspection_results": "Pending",
+      "supply_risk_score": 69.6593,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU18",
+      "product_type": "Haircare",
+      "location": "Kolkata",
+      "supplier_name": "Supplier 2",
+      "revenue_generated": 9364.673505076173,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 64.3114,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU8",
+      "product_type": "Cosmetics",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 4",
+      "revenue_generated": 7517.363210631127,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 61.2043,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU1",
+      "product_type": "Skincare",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 3",
+      "revenue_generated": 7460.900065445849,
+      "inventory_health": "Low",
+      "inspection_results": "Pending",
+      "supply_risk_score": 90.8797,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU95",
+      "product_type": "Haircare",
+      "location": "Mumbai",
+      "supplier_name": "Supplier 4",
+      "revenue_generated": 7386.363944048664,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 70.3026,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU47",
+      "product_type": "Skincare",
+      "location": "Kolkata",
+      "supplier_name": "Supplier 1",
+      "revenue_generated": 7089.474249934186,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 65.5571,
+      "action_priority_score": 88,
+      "recommended_action": "replenish, quality closure, supplier review, regional protection",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU87",
+      "product_type": "Haircare",
+      "location": "Chennai",
+      "supplier_name": "Supplier 3",
+      "revenue_generated": 5133.846701086692,
+      "inventory_health": "Low",
+      "inspection_results": "Fail",
+      "supply_risk_score": 79.4503,
+      "action_priority_score": 87,
+      "recommended_action": "replenish, quality review, supplier review, transport cost review",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU4",
+      "product_type": "Skincare",
+      "location": "Delhi",
+      "supplier_name": "Supplier 1",
+      "revenue_generated": 2686.505151567447,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 67.0387,
+      "action_priority_score": 87,
+      "recommended_action": "replenish, quality review, supplier review, transport cost review",
+      "anomaly_reasons": "cost_to_revenue_ratio; inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU83",
+      "product_type": "Haircare",
+      "location": "Bangalore",
+      "supplier_name": "Supplier 1",
+      "revenue_generated": 2411.754632110491,
+      "inventory_health": "Low",
+      "inspection_results": "Fail",
+      "supply_risk_score": 66.5959,
+      "action_priority_score": 87,
+      "recommended_action": "replenish, quality review, supplier review, transport cost review",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU80",
+      "product_type": "Skincare",
+      "location": "Chennai",
+      "supplier_name": "Supplier 3",
+      "revenue_generated": 8651.672682982065,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 66.9901,
+      "action_priority_score": 85,
+      "recommended_action": "replenish, quality review, supplier review",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU73",
+      "product_type": "Cosmetics",
+      "location": "Chennai",
+      "supplier_name": "Supplier 4",
+      "revenue_generated": 7910.886916140686,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 77.7017,
+      "action_priority_score": 85,
+      "recommended_action": "replenish, quality review, supplier review",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU36",
+      "product_type": "Skincare",
+      "location": "Delhi",
+      "supplier_name": "Supplier 2",
+      "revenue_generated": 7573.402457848733,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 79.5275,
+      "action_priority_score": 85,
+      "recommended_action": "replenish, quality review, supplier review",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU44",
+      "product_type": "Cosmetics",
+      "location": "Delhi",
+      "supplier_name": "Supplier 2",
+      "revenue_generated": 7152.2860494355145,
+      "inventory_health": "Critical",
+      "inspection_results": "Fail",
+      "supply_risk_score": 81.5081,
+      "action_priority_score": 85,
+      "recommended_action": "replenish, quality review, supplier review",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU22",
+      "product_type": "Haircare",
+      "location": "Kolkata",
+      "supplier_name": "Supplier 4",
+      "revenue_generated": 2390.8078665561734,
+      "inventory_health": "Low",
+      "inspection_results": "Fail",
+      "supply_risk_score": 80.0944,
+      "action_priority_score": 85,
+      "recommended_action": "replenish, quality review, supplier review, regional protection",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU9",
+      "product_type": "Skincare",
+      "location": "Chennai",
+      "supplier_name": "Supplier 2",
+      "revenue_generated": 4971.145987585558,
+      "inventory_health": "Critical",
+      "inspection_results": "Pending",
+      "supply_risk_score": 80.2073,
+      "action_priority_score": 80,
+      "recommended_action": "replenish, quality closure, supplier review, transport cost review",
+      "anomaly_reasons": "inventory_turnover_proxy"
+    },
+    {
+      "sku": "SKU72",
+      "product_type": "Cosmetics",
+      "location": "Bangalore",
+      "supplier_name": "Supplier 1",
+      "revenue_generated": 2633.1219813122557,
+      "inventory_health": "Low",
+      "inspection_results": "Pending",
+      "supply_risk_score": 75.2888,
+      "action_priority_score": 80,
+      "recommended_action": "replenish, quality closure, supplier review, transport cost review",
+      "anomaly_reasons": ""
+    },
+    {
+      "sku": "SKU46",
+      "product_type": "Haircare",
+      "location": "Chennai",
+      "supplier_name": "Supplier 3",
+      "revenue_generated": 2556.7673606335957,
+      "inventory_health": "Low",
+      "inspection_results": "Pending",
+      "supply_risk_score": 78.562,
+      "action_priority_score": 80,
+      "recommended_action": "replenish, quality closure, supplier review, transport cost review",
+      "anomaly_reasons": ""
+    }
+  ],
+  "operating_insights": [
+    "Skincare is the largest revenue category at $241,628; protect its replenishment and quality workflow first.",
+    "Low and critical inventory records expose $337,804 of revenue across 54 records; prioritize high-revenue low-stock SKUs.",
+    "Quality workflow is material: Fail exposes $190,566 and Pending exposes $255,730; Pending should be treated as unresolved risk.",
+    "Supplier 4 is the top remediation candidate with average risk 70.4, fail rate 66.7%, and action 'supplier remediation'.",
+    "Mumbai leads city revenue at $137,755; use city drill-down to protect service and inventory in that region.",
+    "Road has the highest average cost-to-revenue ratio at 15.4%; review lane and carrier economics before renegotiation."
+  ],
+  "model_applicability": {
+    "prediction_status": "unsupported_without_verified_target",
+    "method": "descriptive operations analysis, transparent scoring, segmentation, and anomaly review",
+    "leakage_check": [
+      "Current dashboard scoring uses operating fields for triage and does not claim future prediction.",
+      "No future demand, actual late-delivery, actual order-failure, or stockout outcome target is present.",
+      "If prediction is added later, every feature must be confirmed as available at decision time."
+    ]
+  }
+}

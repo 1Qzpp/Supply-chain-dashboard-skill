@@ -1,0 +1,93 @@
+{
+  "source": {
+    "rows": 100,
+    "columns": 24,
+    "original_columns": [
+      "Product type",
+      "SKU",
+      "Price",
+      "Availability",
+      "Number of products sold",
+      "Revenue generated",
+      "Customer demographics",
+      "Stock levels",
+      "Lead times",
+      "Order quantities",
+      "Shipping times",
+      "Shipping carriers",
+      "Shipping costs",
+      "Supplier name",
+      "Location",
+      "Lead time",
+      "Production volumes",
+      "Manufacturing lead time",
+      "Manufacturing costs",
+      "Inspection results",
+      "Defect rates",
+      "Transportation modes",
+      "Routes",
+      "Costs"
+    ]
+  },
+  "cleaned": {
+    "rows": 100,
+    "columns": 55,
+    "normalized_columns": [
+      "product_type",
+      "sku",
+      "price",
+      "availability",
+      "number_of_products_sold",
+      "revenue_generated",
+      "customer_demographics",
+      "stock_levels",
+      "lead_times_days",
+      "order_quantities",
+      "shipping_time_days",
+      "shipping_carriers",
+      "shipping_costs",
+      "supplier_name",
+      "location",
+      "supplier_lead_time_days",
+      "production_volumes",
+      "manufacturing_lead_time_days",
+      "manufacturing_costs",
+      "inspection_results",
+      "defect_rate_pct",
+      "transportation_modes",
+      "routes",
+      "costs"
+    ],
+    "missing_values": 0,
+    "duplicate_rows": 0
+  },
+  "field_detection": {
+    "date_fields": [],
+    "geography_field": "location",
+    "sku_field": "sku",
+    "category_field": "product_type",
+    "supplier_field": "supplier_name",
+    "transport_fields": [
+      "transportation_modes",
+      "routes",
+      "shipping_carriers"
+    ],
+    "quality_fields": [
+      "inspection_results",
+      "defect_rate_pct"
+    ]
+  },
+  "cleaning_actions": [
+    "Normalized source columns to snake_case and preserved a raw CSV copy.",
+    "Kept similarly named lead-time fields separate instead of forcing a merge.",
+    "Preserved source-provided revenue_generated as the authoritative revenue field.",
+    "Added inventory, quality, cost, margin, exposure, risk, anomaly, supplier, and action-priority fields."
+  ],
+  "source_limitations": [
+    "No reliable date field exists, so time trend, seasonality, forecasting, and time-based late-rate tracking are not shown.",
+    "No delivery status or order completeness field exists, so actual on-time delivery and actual perfect order rate are not claimed.",
+    "No verified supervised target variable exists; prediction models are documented as unsupported rather than invented.",
+    "The map is a schematic city operations drill-down based on location names, not an exact geographic boundary file.",
+    "Source-provided revenue_generated is used as reported and is not recomputed from price multiplied by quantity."
+  ]
+}
