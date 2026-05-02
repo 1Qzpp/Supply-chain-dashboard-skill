@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文供应链看板"
+  short_description: "把运营数据构建为中文供应链分析看板和报告。"
+  default_prompt: "使用 $supply-chain-dashboard-cn，把供应链运营数据构建为中文管理层看板：标题栏只放主标题，包含总览主页、专项分析、证据文件、数据质量报告和独立分析报告。"
