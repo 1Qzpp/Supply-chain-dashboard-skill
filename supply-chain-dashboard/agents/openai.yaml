@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supply Chain Dashboard EN"
+  short_description: "Build English executive supply chain dashboards and reports from operations data."
+  default_prompt: "Use $supply-chain-dashboard-en to build an English executive supply chain analytics dashboard with a title-only app bar, Overview page, Focused Analysis page, evidence files, data quality report, and standalone analysis report."
